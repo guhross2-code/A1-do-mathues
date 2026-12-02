@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clínica Ross — Clínica veterinária</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- TELA DE BOAS-VINDAS (ocupa a altura da tela) -->
+  <header class="boas-vindas">
+    <!-- Barra da aula: logo do CEUNSP e nome da disciplina -->
+    <div class="barra-aula">
+      <img src="imagens/logo-ceunsp.png" alt="CEUNSP">
+      <p>Desenvolvimento Front-End para Web<br>Aula 06 · Introdução ao JavaScript</p>
+    </div>
+
+    <div class="conteudo-inicio">
+      <h1>Bem-vindo à Clínica Ross</h1>
+      <p class="subtitulo">Cuidado e carinho com o seu pet</p>
+      <a href="#sistema" class="botao-rolar">Acessar o sistema ↓</a>
+    </div>
+  </header>
+
+  <!-- PARTE DE BAIXO: AS OPÇÕES DO SISTEMA -->
+  <main id="sistema" class="area-sistema">
+    <h2 class="titulo-secao">Cadastro e Consultas</h2>
+
+    <div class="colunas">
+
+      <!-- COLUNA 1: cadastrar um animal -->
+      <div class="cartao">
+        <h2>1. Cadastrar animal</h2>
+
+        <form id="form-cadastro">
+          <label for="nome-animal">Nome do animal</label>
+          <input type="text" id="nome-animal" placeholder="Ex.: Romeu">
+      
+          <label for="idade-do-animal">Idade do animal</label>
+          <input type="text" id="idade-do-animal" placeholder="Ex.: 3 anos">
+
+          <label for="especie">Espécie</label>
+          <select id="especie">
+            <option value="Cachorro">Cachorro</option>
+            <option value="Gato">Gato</option>
+            <option value="Ave">Ave</option>
+            <option value="Peixe">Peixe</option>
+            <option value="Outro">Outro</option>
+          </select>
+
+          <label for="nome-dono">Nome do dono</label>
+          <input type="text" id="nome-dono" placeholder="Ex.: Ana Souza">
+
+          <label for="telefone">Telefone do dono</label>
+          <input type="text" id="telefone" placeholder="Ex.: (11) 99999-0000">
+
+          <button type="submit">Cadastrar</button>
+        </form>
+
+        <!-- O JavaScript escreve os avisos aqui -->
+        <p id="aviso" class="aviso"></p>
+      </div>
+
+      <!-- COLUNA 2: consultar os animais cadastrados -->
+      <div class="cartao">
+        <h2>2. Consultar</h2>
+
+        <label for="busca">Buscar pelo nome do animal ou do dono</label>
+        <input type="text" id="busca" placeholder="Digite para filtrar...">
+
+        <!-- A lista é montada pelo JavaScript -->
+        <ul id="lista" class="lista"></ul>
+
+        <button type="button" id="apagar-tudo" class="botao-claro">Apagar todos os cadastros</button>
+      </div>
+
+      <!-- COLUNA 3: a ficha do animal escolhido (começa escondida) -->
+      <div class="cartao" id="ficha" hidden>
+        <h2>3. Ficha de <span id="ficha-nome"></span></h2>
+
+        <p><b>Idade:</b> <span id="ficha-idade"></span></p>
+        <p><b>Espécie:</b> <span id="ficha-especie"></span></p>
+        <p><b>Dono:</b> <span id="ficha-dono"></span></p>
+        <p><b>Telefone:</b> <span id="ficha-telefone"></span></p>
+
+        <h3>Nova consulta</h3>
+        <form id="form-consulta">
+          <label for="data">Data</label>
+          <input type="date" id="data">
+
+          <label for="motivo">Motivo</label>
+          <input type="text" id="motivo" placeholder="Ex.: Vacina antirrábica">
+
+          <button type="submit">Registrar consulta</button>
+        </form>
+
+        <h3>Últimas consultas</h3>
+        <ul id="consultas" class="lista"></ul>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
