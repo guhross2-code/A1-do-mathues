@@ -2,7 +2,7 @@
    CEUNSP · Desenvolvimento Front-End para Web
    Aula 06 · Exemplo 5 — Clínica veterinária
    ============================================= */
-
+/* --- Esse comando faz a tela rolar para baixo --- */
 html {
   scroll-behavior: smooth;
 }
@@ -49,7 +49,7 @@ h1 {
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
 }
 
-/* Botão/link que leva para baixo */
+/* Botão para acessar o sistema, e a cor do botao */
 .botao-rolar {
   display: inline-block;
   text-decoration: none;
@@ -61,6 +61,7 @@ h1 {
   font-weight: bold;
 }
 
+/* esse comando faz o botão trocar de corrrr --- */
 .botao-rolar:hover {
   background-color: #C2410C;
 }
